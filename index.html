@@ -45,12 +45,11 @@ a:focus-visible{outline:3px solid var(--main);outline-offset:2px}
 <main class="wrap" id="main"></main>
 <script>
 const PANA='https://panasonic.jp/content/dam/panasonic/jp/ja/pim-assets/support/manual/000/000/000/',
- HIT='https://www.kadenova.global/ja-jp/hitachi/support/wash/item/docs/',
  ROBO='https://cdn.shopify.com/s/files/1/0078/9754/6842/files/';
 // n:名前 m:メーカーと型番 i:絵 u:説明書 s:大きさ x:ほかの書類[名前,URL,大きさ]
 const DATA=[
  {id:'laundry',h:'洗濯・お湯',a:[
-  {n:'洗濯乾燥機',m:'日立 BD-V3400L',i:'<rect x="4" y="2.5" width="16" height="19" rx="1.5"/><circle cx="12" cy="13.5" r="5"/><path d="M7 5.5h4M17 5.5h.1M8.5 14c1.5-1.5 2.5 1 3.5 0s2-1 3.5 0"/>',u:HIT+'bd-v3400l_a.pdf',s:'9MB',x:[['かんたんガイド（2ページ）',HIT+'bd-v3400l_kg_a.pdf','1MB']]},
+  {n:'洗濯乾燥機',m:'日立 BD-V3400L',i:'<rect x="4" y="2.5" width="16" height="19" rx="1.5"/><circle cx="12" cy="13.5" r="5"/><path d="M7 5.5h4M17 5.5h.1M8.5 14c1.5-1.5 2.5 1 3.5 0s2-1 3.5 0"/>',u:'https://www.kadenova.global/ja-jp/hitachi/support/wash/item/docs/bd-v3400l_a.pdf',s:'9MB'},
   {n:'ガス衣類乾燥機（乾太くん）',m:'リンナイ RDT-80U',i:'<rect x="4" y="2.5" width="16" height="19" rx="1.5"/><circle cx="12" cy="12" r="5.5"/><path d="M12 9c2 2 2.5 3 2.5 4a2.5 2.5 0 0 1-5 0c0-1.5 1.5-2 2.5-4z"/>',u:'pdf/rinnai-rdt-80u.pdf',s:'12MB'},
   {n:'給湯器（エコキュート）',m:'ダイキン EQ46VFV',i:'<rect x="3" y="2.5" width="9" height="19" rx="1.5"/><path d="M5.5 6h4M12 15h4a3 3 0 0 0 3-3V9M16.5 9h5M17.5 6l.5-2M20.5 6l.5-2"/>',u:'pdf/daikin-eq46vfv.pdf',s:'26MB',x:[['据付説明書','pdf/daikin-eq46vfv-install.pdf','8MB']]}
  ]},
